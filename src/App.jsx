@@ -1,7 +1,5 @@
-import Exercise from "./Exercise";
-
 function App() {
-  return <Exercise />;
+  return <h1>Admin UI</h1>;
 }
 
 export default App;
