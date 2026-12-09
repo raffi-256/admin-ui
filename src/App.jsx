@@ -1,5 +1,12 @@
+import "./App.css";
+import SignUpPage from "./pages/signUp";
+
 function App() {
-  return <h1>Admin UI</h1>;
+  return (
+    <>
+      <SignUpPage />
+    </>
+  );
 }
 
 export default App;
