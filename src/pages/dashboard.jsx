@@ -13,23 +13,29 @@ import {
   transactions,
   bills,
   expensesBreakdowns,
+  balances,
+  goals,
+  expensesStatistics,
 } from "../data";
 
 function dashboard() {
   console.log(transactions);
   console.log(bills);
   console.log(expensesBreakdowns);
+  console.log(balances);
+  console.log(goals);
+  console.log(expensesStatistics);
 
   return (
     <>
       <MainLayout>
         <div className="grid sm:grid-cols-12 gap-6">
           <div className="sm:col-span-4">
-            <CardBalance />
+            <CardBalance data={balances} />
           </div>
 
           <div className="sm:col-span-4">
-            <CardGoal />
+            <CardGoal data={goals} />
           </div>
 
           <div className="sm:col-span-4">
@@ -41,7 +47,7 @@ function dashboard() {
           </div>
 
           <div className="sm:col-span-8">
-            <CardStatistic />
+            <CardStatistic data={expensesStatistics} />
           </div>
 
           <div className="sm:col-span-8">
