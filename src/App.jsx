@@ -4,7 +4,8 @@ import "./App.css";
 import SignInPage from "./pages/signIn";
 import SignUpPage from "./pages/signUp";
 import ErrorPage from "./pages/error";
-import PageDashboard from "./pages/PageDashboard";
+import DashboardPage from "./pages/dashboard";
+import BalancePage from "./pages/balance";
 
 import {
   createBrowserRouter,
@@ -15,7 +16,7 @@ function App() {
   const myRouter = createBrowserRouter([
     {
       path: "/",
-      element: <PageDashboard />,
+      element: <DashboardPage />,
       errorElement: <ErrorPage />,
     },
     {
@@ -25,6 +26,10 @@ function App() {
     {
       path: "/register",
       element: <SignUpPage />,
+    },
+    {
+      path: "/balance",
+      element: <BalancePage />,
     },
   ]);
 
